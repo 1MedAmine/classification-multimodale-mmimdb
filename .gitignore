@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Données (dataset mm-IMDb, environ 16 Go, à récupérer sur Kaggle)
+data/
+*.hdf5
+*.h5
+metadata.npy
+
+# Poids des modèles entraînés (trop volumineux pour GitHub)
+*.pt
+*.pth
+
+# Environnement et IDE
+.env
+.vscode/
+.idea/
+
+# Système
+.DS_Store
+Thumbs.db
+desktop.ini
