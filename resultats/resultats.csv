@@ -1,0 +1,6 @@
+,F1 micro,F1 macro,F1 weighted,F1 samples,F1 macro (val)
+Image seule (CNN),0.4045,0.2928,0.4389,0.3994,0.3142
+Texte seul (BiLSTM),0.5392,0.4211,0.5369,0.5349,0.4518
+Fusion tardive,0.5674,0.4549,0.5637,0.5642,0.4882
+Concaténation,0.5634,0.4534,0.5626,0.5615,0.4848
+GMU,0.5597,0.4555,0.5623,0.5585,0.484
